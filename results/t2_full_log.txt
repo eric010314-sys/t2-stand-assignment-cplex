@@ -1,0 +1,425 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               1200
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Found incumbent of value 6.7230000e+08 after 0.06 sec. (92.68 ticks)
+Tried aggregator 2 times.
+MIP Presolve eliminated 38058 rows and 4 columns.
+MIP Presolve modified 2312 coefficients.
+Aggregator did 761028 substitutions.
+Reduced MIP has 12765 rows, 29508 columns, and 502580 nonzeros.
+Reduced MIP has 29508 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 2.78 sec. (3363.64 ticks)
+Probing time = 0.02 sec. (9.96 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 12765 rows, 29508 columns, and 502580 nonzeros.
+Reduced MIP has 29508 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.28 sec. (447.10 ticks)
+Probing time = 0.02 sec. (10.13 ticks)
+Clique table members: 13810.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 10 threads.
+Root relaxation solution time = 3.90 sec. (3290.82 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       6.72300e+08        0.0000           100.00%
+*     0+    0                      2910841.0000        0.0000           100.00%
+*     0+    0                      2910701.0000        0.0000           100.00%
+*     0+    0                       675449.0000        0.0000           100.00%
+      0     0   630646.4891   885   675449.0000   630646.4891       37    6.63%
+      0     0   631296.9346   762   675449.0000      Cuts: 75     1830    6.54%
+      0     0   631562.2860   834   675449.0000      Cuts: 58     3522    6.50%
+      0     0   631627.0897   806   675449.0000      Cuts: 35     4168    6.49%
+*     0+    0                       660804.0000   631627.0897             4.42%
+*     0+    0                       638316.0000   631627.0897             1.05%
+*     0+    0                       634920.0000   631627.0897             0.52%
+*     0+    0                       634642.0000   631627.0897             0.48%
+      0     0  -1.00000e+75     0   634642.0000   631627.0897     4168    0.48%
+      0     0   631642.9579   807   634642.0000      Cuts: 17     4446    0.47%
+      0     0   631671.4464   742   634642.0000       Cuts: 8     4703    0.47%
+      0     0   631700.2654   754   634642.0000       Cuts: 6     4911    0.46%
+*     0+    0                       632445.0000   631700.2654             0.12%
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 5928 rows and 12735 columns.
+MIP Presolve modified 113 coefficients.
+Aggregator did 8 substitutions.
+Reduced MIP has 6829 rows, 16764 columns, and 242788 nonzeros.
+Reduced MIP has 16764 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.20 sec. (317.44 ticks)
+Probing time = 0.02 sec. (6.38 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 6829 rows, 16764 columns, and 242788 nonzeros.
+Reduced MIP has 16764 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.14 sec. (211.89 ticks)
+Represolve time = 0.73 sec. (1069.94 ticks)
+Probing time = 0.01 sec. (6.38 ticks)
+Clique table members: 7525.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 10 threads.
+Root relaxation solution time = 1.03 sec. (1015.70 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       632445.0000   631700.2654             0.12%
+      0     0   631700.2654   867   632445.0000   631700.2654     4940    0.12%
+      0     0   631714.2283   836   632445.0000      Cuts: 26     5323    0.12%
+*     0+    0                       632264.0000   631714.2283             0.09%
+      0     0   631726.8060   820   632264.0000      Cuts: 12     5577    0.08%
+      0     0   631727.3765   815   632264.0000       Cuts: 3     5668    0.08%
+*     0+    0                       632131.0000   631727.3765             0.06%
+      0     0  -1.00000e+75     0   632131.0000   631727.3765     5668    0.06%
+      0     0   631737.0630   766   632131.0000      Cuts: 10     6012    0.06%
+      0     0   631739.9444   645   632131.0000      Cuts: 20     6083    0.06%
+      0     0   631749.6258   864   632131.0000      Cuts: 29     6277    0.06%
+      0     0   631752.1708   803   632131.0000   ZeroHalf: 3     6385    0.06%
+      0     2   631752.1708   803   632131.0000   631752.1708     6385    0.06%
+Elapsed time = 25.84 sec. (30792.61 ticks, tree = 0.02 MB, solutions = 11)
+      1     3   631797.1182   730   632131.0000   631752.1740     7807    0.06%
+      5     5   631804.6489   733   632131.0000   631752.1740     8403    0.06%
+      8     8   631829.3156   745   632131.0000   631766.1111    11071    0.06%
+     15     7   631811.3354   806   632131.0000   631766.1923    11009    0.06%
+     22    16   631896.3724   773   632131.0000   631766.1923    18931    0.06%
+     25    18   631826.2987   826   632131.0000   631804.6489    21952    0.05%
+     32    24   631836.0893   754   632131.0000   631811.5219    27903    0.05%
+     36    30   631870.6671   788   632131.0000   631812.4467    40368    0.05%
+     40    33   631844.8812   580   632131.0000   631812.4467    44722    0.05%
+     58    51   631886.1863   702   632131.0000   631812.4467    76195    0.05%
+Elapsed time = 31.67 sec. (34313.38 ticks, tree = 0.11 MB, solutions = 11)
+*   110    60      integral     0   631996.0000   631812.4467    84633    0.03%
+    141    49   631994.8164   684   631996.0000   631812.4467    78750    0.03%
+*   152    76      integral     0   631863.0000   631812.4467    95262    0.01%
+    333    17   631860.5000   468   631863.0000   631826.6717   128998    0.01%
+    479    12   631858.6241   670   631863.0000   631839.3590   148504    0.00%
+
+GUB cover cuts applied:  33
+Clique cuts applied:  20
+Cover cuts applied:  11
+Implied bound cuts applied:  7
+Mixed integer rounding cuts applied:  7
+Zero-half cuts applied:  35
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  6
+
+Root node processing (before b&c):
+  Real time             =   25.70 sec. (30782.98 ticks)
+Parallel b&c, 10 threads:
+  Real time             =   10.79 sec. (6552.64 ticks)
+  Sync time (average)   =    2.07 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =   36.49 sec. (37335.62 ticks)
+=== t2_full ===
+status = integer optimal solution   vars / cons = 790,540 / 811,851   build 15.4s  solve 37.1s  gap 0.0000%
+Objective = 631,863.00   Z1 = 544,303.00   Z2 = 87,560.00   Z3 = 0.00
+  F001 -> stand 265
+  F002 -> stand 241
+  F003 -> stand 267
+  F004 -> stand 249
+  F005 -> stand 240
+  F006 -> stand 237
+  F007 -> stand 242
+  F008 -> stand 268
+  F009 -> stand 243
+  F010 -> stand 239
+  F011 -> stand 283
+  F012 -> stand 245
+  F013 -> stand 259
+  F014 -> stand 264
+  F015 -> stand 238
+  F016 -> stand 272
+  F017 -> stand 312
+  F018 -> stand 244
+  F019 -> stand 266
+  F020 -> stand 261
+  F021 -> stand 235
+  F022 -> stand 308
+  F023 -> stand 311
+  F024 -> stand 270
+  F025 -> stand 260
+  F026 -> stand 269
+  F027 -> stand 241
+  F028 -> stand 250
+  F029 -> stand 231
+  F030 -> stand 317
+  F031 -> stand 234
+  F032 -> stand 243
+  F033 -> stand 258
+  F034 -> stand 309
+  F035 -> stand 255
+  F036 -> stand 314
+  F037 -> stand 307
+  F038 -> stand 310
+  F039 -> stand 248
+  F040 -> stand 271
+  F041 -> stand 267
+  F042 -> stand 256
+  F043 -> stand 275
+  F044 -> stand 285
+  F045 -> stand 263
+  F046 -> stand 246
+  F047 -> stand 291
+  F048 -> stand 273
+  F049 -> stand 304
+  F050 -> stand 262
+  F051 -> stand 313
+  F052 -> stand 276
+  F053 -> stand 288
+  F054 -> stand 293
+  F055 -> stand 274
+  F056 -> stand 280
+  F057 -> stand 236
+  F058 -> stand 257
+  F059 -> stand 252
+  F060 -> stand 240
+  F061 -> stand 319
+  F062 -> stand 305
+  F063 -> stand 239
+  F064 -> stand 266
+  F065 -> stand 233
+  F066 -> stand 315
+  F067 -> stand 247
+  F068 -> stand 321
+  F069 -> stand 230
+  F070 -> stand 251
+  F071 -> stand 264
+  F072 -> stand 242
+  F073 -> stand 238
+  F074 -> stand 259
+  F075 -> stand 287
+  F076 -> stand 270
+  F077 -> stand 295
+  F078 -> stand 265
+  F079 -> stand R02   (bus)
+  F080 -> stand 260
+  F081 -> stand 281
+  F082 -> stand 245
+  F083 -> stand 241
+  F084 -> stand 297
+  F085 -> stand 244
+  F086 -> stand 267
+  F087 -> stand 318
+  F088 -> stand 240
+  F089 -> stand 279
+  F090 -> stand 269
+  F091 -> stand 310
+  F092 -> stand 237
+  F093 -> stand 249
+  F094 -> stand 250
+  F095 -> stand 261
+  F096 -> stand 242
+  F097 -> stand 266
+  F098 -> stand 235
+  F099 -> stand 268
+  F100 -> stand 246
+  F101 -> stand 288
+  F102 -> stand 267
+  F103 -> stand 272
+  F104 -> stand 257
+  F105 -> stand 264
+  F106 -> stand 243
+  F107 -> stand 240
+  F108 -> stand 239
+  F109 -> stand 238
+  F110 -> stand 263
+  F111 -> stand 247
+  F112 -> stand 268
+  F113 -> stand 261
+  F114 -> stand 258
+  F115 -> stand 241
+  F116 -> stand 293
+  F117 -> stand 270
+  F118 -> stand 285
+  F119 -> stand 274
+  F120 -> stand 234
+  F121 -> stand 312
+  F122 -> stand 245
+  F123 -> stand 233
+  F124 -> stand 259
+  F125 -> stand 237
+  F126 -> stand 244
+  F127 -> stand 309
+  F128 -> stand 262
+  F129 -> stand 242
+  F130 -> stand 281
+  F131 -> stand 265
+  F132 -> stand 287
+  F133 -> stand 266
+  F134 -> stand 304
+  F135 -> stand 235
+  F136 -> stand 291
+  F137 -> stand 264
+  F138 -> stand 269
+  F139 -> stand 240
+  F140 -> stand 239
+  F141 -> stand 249
+  F142 -> stand 268
+  F143 -> stand 314
+  F144 -> stand 243
+  F145 -> stand 271
+  F146 -> stand 315
+  F147 -> stand 248
+  F148 -> stand 313
+  F149 -> stand 272
+  F150 -> stand 270
+  F151 -> stand 295
+  F152 -> stand 317
+  F153 -> stand 236
+  F154 -> stand 260
+  F155 -> stand 318
+  F156 -> stand 308
+  F157 -> stand 241
+  F158 -> stand 311
+  F159 -> stand 250
+  F160 -> stand 266
+  F161 -> stand 267
+  F162 -> stand 244
+  F163 -> stand 242
+  F164 -> stand 307
+  F165 -> stand 238
+  F166 -> stand 233
+  F167 -> stand 283
+  F168 -> stand 262
+  F169 -> stand 247
+  F170 -> stand 297
+  F171 -> stand 240
+  F172 -> stand 264
+  F173 -> stand 258
+  F174 -> stand 261
+  F175 -> stand 260
+  F176 -> stand 269
+  F177 -> stand 230
+  F178 -> stand 265
+  F179 -> stand 241
+  F180 -> stand 259
+  F181 -> stand 274
+  F182 -> stand 237
+  F183 -> stand 270
+  F184 -> stand 234
+  F185 -> stand 245
+  F186 -> stand 263
+  F187 -> stand 309
+  F188 -> stand 239
+  F189 -> stand 266
+  F190 -> stand 235
+  F191 -> stand 272
+  F192 -> stand 243
+  F193 -> stand 264
+  F194 -> stand 242
+  F195 -> stand 268
+  F196 -> stand 241
+  F197 -> stand 267
+  F198 -> stand 240
+  F199 -> stand 238
+  F200 -> stand 266
+  F201 -> stand 269
+  F202 -> stand 265
+  F203 -> stand 244
+  F204 -> stand 237
+  F205 -> stand 264
+  F206 -> stand 268
+  F207 -> stand 234
+  F208 -> stand 241
+  F209 -> stand 263
+  F210 -> stand 243
+  F211 -> stand 245
+  F212 -> stand 235
+  F213 -> stand 242
+  F214 -> stand 240
+  F215 -> stand 231
+  F216 -> stand 266
+  F217 -> stand 267
+  F218 -> stand 259
+  F219 -> stand 246
+  F220 -> stand 264
+  F221 -> stand 313
+  F222 -> stand 261
+  F223 -> stand 236
+  F224 -> stand 257
+  F225 -> stand 265
+  F226 -> stand 268
+  F227 -> stand 244
+  F228 -> stand 308
+  F229 -> stand 237
+  F230 -> stand 241
+  F231 -> stand 312
+  F232 -> stand 247
+  F233 -> stand 238
+  F234 -> stand 262
+  F235 -> stand 263
+  F236 -> stand 240
+  F237 -> stand 250
+  F238 -> stand 288
+  F239 -> stand 272
+  F240 -> stand 243
+  F241 -> stand 274
+  F242 -> stand 270
+  F243 -> stand 235
+  F244 -> stand 271
+  F245 -> stand 245
+  F246 -> stand 248
+  F247 -> stand 269
+  F248 -> stand 311
+  F249 -> stand 273
+  F250 -> stand 239
+  F251 -> stand 252
+  F252 -> stand 266
+  F253 -> stand 246
+  F254 -> stand 230
+  F255 -> stand 242
+  F256 -> stand 314
+  F257 -> stand 283
+  F258 -> stand 257
+  F259 -> stand 249
+  F260 -> stand 268
+  F261 -> stand 264
+  F262 -> stand 310
+  F263 -> stand 241
+  F264 -> stand 232
+  F265 -> stand 287
+  F266 -> stand 240
+  F267 -> stand 275
+  F268 -> stand 244
+  F269 -> stand 233
+  F270 -> stand 261
+  F271 -> stand 315
+  F272 -> stand 236
+  F273 -> stand 291
+  F274 -> stand 237
+  F275 -> stand 265
+  F276 -> stand 262
+  F277 -> stand 258
+  F278 -> stand 263
+  F279 -> stand 259
+  F280 -> stand 270
+  F281 -> stand 266
+  F282 -> stand 242
+  F283 -> stand 235
+  F284 -> stand 274
+  F285 -> stand 267
+  F286 -> stand 238
+  F287 -> stand 272
+  F288 -> stand 269
+  F289 -> stand 265
+  F290 -> stand 264
+  F291 -> stand 261
+  F292 -> stand 245
+  F293 -> stand 246
+  F294 -> stand 237
+  F295 -> stand 240
+  F296 -> stand 241
+  F297 -> stand 243
+  F298 -> stand 266
+  F299 -> stand 242
+  F300 -> stand 267
+검증: 통과   (재계산 Z1=544,303, Z2=87,560, Z3=0, 기본식 기준)
+결과 저장: /Users/leeyonghyek/Desktop/경영과학_최종프로젝트/results/t2_full.html, t2_full_assignment.csv, t2_full_result.json
+exit=0

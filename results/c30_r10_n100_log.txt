@@ -1,0 +1,156 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               600
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Found incumbent of value 5.5100000e+07 after 0.01 sec. (7.99 ticks)
+Tried aggregator 2 times.
+MIP Presolve eliminated 12105 rows and 2 columns.
+MIP Presolve modified 593 coefficients.
+Aggregator did 64429 substitutions.
+Reduced MIP has 1351 rows, 2986 columns, and 18634 nonzeros.
+Reduced MIP has 2986 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.15 sec. (168.15 ticks)
+Probing time = 0.00 sec. (2.72 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 1351 rows, 2986 columns, and 18634 nonzeros.
+Reduced MIP has 2986 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (16.85 ticks)
+Probing time = 0.01 sec. (2.71 ticks)
+Clique table members: 3127.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 10 threads.
+Root relaxation solution time = 0.03 sec. (28.11 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       5.51000e+07     4460.0000            99.99%
+*     0+    0                       245162.0000     4460.0000            98.18%
+*     0+    0                       245012.0000     4460.0000            98.18%
+      0     0   226383.1667   118   245012.0000   226383.1667     1004    7.60%
+*     0+    0                       227655.0000   226383.1667             0.56%
+      0     0        cutoff         227655.0000   227655.0000     1091    0.00%
+Elapsed time = 0.26 sec. (292.31 ticks, tree = 0.01 MB, solutions = 4)
+
+GUB cover cuts applied:  6
+Clique cuts applied:  2
+Mixed integer rounding cuts applied:  5
+Zero-half cuts applied:  21
+Lift and project cuts applied:  3
+Gomory fractional cuts applied:  8
+
+Root node processing (before b&c):
+  Real time             =    0.27 sec. (295.68 ticks)
+Parallel b&c, 10 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.27 sec. (295.68 ticks)
+=== c30_r10_n100 ===
+status = integer optimal solution   vars / cons = 67,417 / 77,885   build 1.3s  solve 0.3s  gap 0.0000%
+Objective = 227,655.00   Z1 = 201,480.00   Z2 = 26,175.00   Z3 = 0.00
+  F001 -> stand 234
+  F002 -> stand 243
+  F003 -> stand 236
+  F004 -> stand 242
+  F005 -> stand 239
+  F006 -> stand 241
+  F007 -> stand 232
+  F008 -> stand 238
+  F009 -> stand 233
+  F010 -> stand 235
+  F011 -> stand 247
+  F012 -> stand 240
+  F013 -> stand 230
+  F014 -> stand 255
+  F015 -> stand 234
+  F016 -> stand 258
+  F017 -> stand 237
+  F018 -> stand R01   (bus)
+  F019 -> stand 245
+  F020 -> stand 249
+  F021 -> stand 231
+  F022 -> stand 244
+  F023 -> stand 256
+  F024 -> stand 250
+  F025 -> stand 242
+  F026 -> stand 240
+  F027 -> stand 235
+  F028 -> stand 243
+  F029 -> stand 232
+  F030 -> stand 234
+  F031 -> stand 233
+  F032 -> stand 241
+  F033 -> stand 256
+  F034 -> stand 234
+  F035 -> stand 240
+  F036 -> stand 250
+  F037 -> stand 242
+  F038 -> stand 230
+  F039 -> stand 249
+  F040 -> stand 238
+  F041 -> stand 241
+  F042 -> stand 239
+  F043 -> stand 231
+  F044 -> stand 247
+  F045 -> stand 234
+  F046 -> stand 243
+  F047 -> stand 235
+  F048 -> stand 240
+  F049 -> stand 255
+  F050 -> stand 248
+  F051 -> stand 245
+  F052 -> stand 236
+  F053 -> stand 244
+  F054 -> stand 233
+  F055 -> stand 257
+  F056 -> stand 232
+  F057 -> stand 256
+  F058 -> stand 249
+  F059 -> stand 240
+  F060 -> stand R01   (bus)
+  F061 -> stand 236
+  F062 -> stand 241
+  F063 -> stand 234
+  F064 -> stand 242
+  F065 -> stand 233
+  F066 -> stand 243
+  F067 -> stand 240
+  F068 -> stand 232
+  F069 -> stand 233
+  F070 -> stand 241
+  F071 -> stand 242
+  F072 -> stand 241
+  F073 -> stand 233
+  F074 -> stand 234
+  F075 -> stand 232
+  F076 -> stand 250
+  F077 -> stand 242
+  F078 -> stand 258
+  F079 -> stand 235
+  F080 -> stand 247
+  F081 -> stand 239
+  F082 -> stand 243
+  F083 -> stand 240
+  F084 -> stand 246
+  F085 -> stand 241
+  F086 -> stand 244
+  F087 -> stand 238
+  F088 -> stand 256
+  F089 -> stand 232
+  F090 -> stand 255
+  F091 -> stand 249
+  F092 -> stand 231
+  F093 -> stand 234
+  F094 -> stand 236
+  F095 -> stand 243
+  F096 -> stand 233
+  F097 -> stand 240
+  F098 -> stand 235
+  F099 -> stand 242
+  F100 -> stand 234
+검증: 통과   (재계산 Z1=201,480, Z2=26,175, Z3=0, 기본식 기준)
+결과 저장: /Users/leeyonghyek/Desktop/경영과학_최종프로젝트/results/c30_r10_n100.html, c30_r10_n100_assignment.csv, c30_r10_n100_result.json

@@ -1,0 +1,4 @@
+﻿flight,grade,STA(min),STD(min),pax,stand,type,bus,tau,pax*tau
+A,E,0,20,300,FAIL,FAIL,0,,
+B,E,10,25,280,1,contact,0,5,1400
+C,C,5,20,150,2,contact,0,8,1200

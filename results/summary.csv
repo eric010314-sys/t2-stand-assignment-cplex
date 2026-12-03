@@ -1,0 +1,4 @@
+﻿run,status,Z,Z1,Z2,Z3,flights,assigned,failed,bus,vars,cons,verify
+test1,integer optimal solution,22700.0,2600.0,100.0,20000.0,3,2,1,0,43,67,PASS
+test2,integer optimal solution,10260.0,9840.0,420.0,0,3,3,0,2,100,171,PASS
+test3,integer optimal solution,6025.0,5750.0,275.0,0,3,3,0,1,48,75,PASS

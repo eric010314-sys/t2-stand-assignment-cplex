@@ -1,0 +1,4 @@
+﻿flight,grade,STA(min),STD(min),pax,stand,type,bus,tau,pax*tau
+X,F,0,60,500,236R,contact,0,6,3000
+Y,C,10,50,180,R1,remote,1,18,3240
+Z,C,20,40,180,R2,remote,1,20,3600

@@ -1,0 +1,92 @@
+{
+  "name": "test3",
+  "label": "test3",
+  "status": "integer optimal solution",
+  "obj": 6025.0,
+  "Z1": 5750.0,
+  "Z2": 275.0,
+  "Z3": 0,
+  "F_star": null,
+  "n_vars": 48,
+  "n_cons": 75,
+  "build_sec": 0.010261999996146187,
+  "solve_sec": 0.00476533398614265,
+  "gap": 0.0,
+  "params": {
+    "k": 14,
+    "g": 10,
+    "cBus": 100,
+    "muHold": 20000,
+    "lambda1": 1,
+    "lambda2": 1,
+    "lambda3": 1,
+    "maxFail": 3
+  },
+  "flights": [
+    {
+      "id": "P",
+      "grade": "D",
+      "a380": false,
+      "sta": 0,
+      "std": 30,
+      "pax": 200,
+      "stand": "S1",
+      "remote": false,
+      "bus": false,
+      "tau": 5,
+      "delta": 1
+    },
+    {
+      "id": "Q",
+      "grade": "D",
+      "a380": false,
+      "sta": 35,
+      "std": 60,
+      "pax": 200,
+      "stand": "S2",
+      "remote": true,
+      "bus": true,
+      "tau": 20,
+      "delta": 8
+    },
+    {
+      "id": "R",
+      "grade": "D",
+      "a380": false,
+      "sta": 40,
+      "std": 65,
+      "pax": 150,
+      "stand": "S1",
+      "remote": false,
+      "bus": false,
+      "tau": 5,
+      "delta": 9
+    }
+  ],
+  "stands": [
+    {
+      "id": "S1",
+      "remote": false,
+      "maxGrade": "F",
+      "noA380": false,
+      "tau": 5,
+      "cost": 10
+    },
+    {
+      "id": "S2",
+      "remote": true,
+      "maxGrade": "F",
+      "noA380": false,
+      "tau": 20,
+      "cost": 5
+    }
+  ],
+  "adj": [],
+  "mars": [],
+  "verify_errors": [],
+  "recomputed": {
+    "Z1": 5750,
+    "Z2": 275,
+    "Z3": 0
+  }
+}

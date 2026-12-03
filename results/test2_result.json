@@ -1,0 +1,125 @@
+{
+  "name": "test2",
+  "label": "test2",
+  "status": "integer optimal solution",
+  "obj": 10260.0,
+  "Z1": 9840.0,
+  "Z2": 420.0,
+  "Z3": 0,
+  "F_star": null,
+  "n_vars": 100,
+  "n_cons": 171,
+  "build_sec": 0.012174874980701134,
+  "solve_sec": 0.0056751249940134585,
+  "gap": 0.0,
+  "params": {
+    "k": 16,
+    "g": 10,
+    "cBus": 100,
+    "muHold": 60000,
+    "lambda1": 1,
+    "lambda2": 1,
+    "lambda3": 1,
+    "maxFail": 3
+  },
+  "flights": [
+    {
+      "id": "X",
+      "grade": "F",
+      "a380": true,
+      "sta": 0,
+      "std": 60,
+      "pax": 500,
+      "stand": "236R",
+      "remote": false,
+      "bus": false,
+      "tau": 6,
+      "delta": 1
+    },
+    {
+      "id": "Y",
+      "grade": "C",
+      "a380": false,
+      "sta": 10,
+      "std": 50,
+      "pax": 180,
+      "stand": "R1",
+      "remote": true,
+      "bus": true,
+      "tau": 18,
+      "delta": 3
+    },
+    {
+      "id": "Z",
+      "grade": "C",
+      "a380": false,
+      "sta": 20,
+      "std": 40,
+      "pax": 180,
+      "stand": "R2",
+      "remote": true,
+      "bus": true,
+      "tau": 20,
+      "delta": 5
+    }
+  ],
+  "stands": [
+    {
+      "id": "236R",
+      "remote": false,
+      "maxGrade": "F",
+      "noA380": false,
+      "tau": 6,
+      "cost": 10
+    },
+    {
+      "id": "236",
+      "remote": false,
+      "maxGrade": "C",
+      "noA380": false,
+      "tau": 6,
+      "cost": 10
+    },
+    {
+      "id": "237",
+      "remote": false,
+      "maxGrade": "C",
+      "noA380": false,
+      "tau": 7,
+      "cost": 10
+    },
+    {
+      "id": "R1",
+      "remote": true,
+      "maxGrade": "D",
+      "noA380": false,
+      "tau": 18,
+      "cost": 5
+    },
+    {
+      "id": "R2",
+      "remote": true,
+      "maxGrade": "D",
+      "noA380": false,
+      "tau": 20,
+      "cost": 5
+    }
+  ],
+  "adj": [],
+  "mars": [
+    [
+      "236R",
+      "236"
+    ],
+    [
+      "236R",
+      "237"
+    ]
+  ],
+  "verify_errors": [],
+  "recomputed": {
+    "Z1": 9840,
+    "Z2": 420,
+    "Z3": 0
+  }
+}

@@ -1,0 +1,145 @@
+=== c22_r8_n140 ===
+status = integer optimal solution   vars / cons = 83,008 / 92,008   build 1.6s  solve 0.4s  gap 0.0000%
+Objective = 10,702,004.00   Z1 = 308,129.00   Z2 = 32,875.00   Z3 = 10,361,000.00
+  F001 -> stand 239
+  F002 -> stand 237
+  F003 -> stand 249
+  F004 -> stand 238
+  F005 -> stand 234
+  F006 -> stand 241
+  F007 : FAIL
+  F008 -> stand 232
+  F009 : FAIL
+  F010 -> stand 250
+  F011 -> stand 233
+  F012 -> stand 235
+  F013 -> stand R03   (bus)
+  F014 -> stand R07   (bus)
+  F015 -> stand 245
+  F016 -> stand 240
+  F017 : FAIL
+  F018 -> stand R04   (bus)
+  F019 -> stand R06   (bus)
+  F020 -> stand 239
+  F021 -> stand R01   (bus)
+  F022 -> stand 248
+  F023 : FAIL
+  F024 -> stand 247
+  F025 -> stand 243
+  F026 : FAIL
+  F027 -> stand 230
+  F028 -> stand R02   (bus)
+  F029 -> stand 244
+  F030 -> stand 231
+  F031 -> stand 236
+  F032 -> stand R05   (bus)
+  F033 -> stand 238
+  F034 -> stand 249
+  F035 -> stand 240
+  F036 -> stand 232
+  F037 -> stand 237
+  F038 -> stand 234
+  F039 -> stand 239
+  F040 -> stand 233
+  F041 -> stand 230
+  F042 -> stand R04   (bus)
+  F043 -> stand R03   (bus)
+  F044 -> stand 240
+  F045 -> stand 241
+  F046 -> stand 244
+  F047 -> stand 239
+  F048 -> stand R06   (bus)
+  F049 -> stand 249
+  F050 -> stand 236
+  F051 -> stand 235
+  F052 -> stand 250
+  F053 -> stand 251
+  F054 -> stand R05   (bus)
+  F055 -> stand 238
+  F056 -> stand 242
+  F057 -> stand 231
+  F058 -> stand R01   (bus)
+  F059 -> stand 240
+  F060 -> stand 237
+  F061 -> stand 232
+  F062 -> stand 239
+  F063 -> stand 243
+  F064 -> stand R08   (bus)
+  F065 -> stand 247
+  F066 -> stand 241
+  F067 -> stand 230
+  F068 -> stand 233
+  F069 -> stand 246
+  F070 -> stand 245
+  F071 -> stand 234
+  F072 -> stand 244
+  F073 : FAIL
+  F074 -> stand 231
+  F075 -> stand R03   (bus)
+  F076 -> stand 250
+  F077 -> stand 239
+  F078 -> stand 238
+  F079 -> stand R01   (bus)
+  F080 -> stand 243
+  F081 -> stand R06   (bus)
+  F082 -> stand 232
+  F083 : FAIL
+  F084 -> stand 236
+  F085 -> stand 249
+  F086 -> stand 233
+  F087 -> stand 240
+  F088 -> stand 234
+  F089 -> stand R05   (bus)
+  F090 -> stand 239
+  F091 -> stand 237
+  F092 -> stand 245
+  F093 -> stand 240
+  F094 -> stand 232R
+  F095 -> stand 232L
+  F096 -> stand 238
+  F097 -> stand 239
+  F098 -> stand 233
+  F099 -> stand 234
+  F100 : FAIL
+  F101 : FAIL
+  F102 -> stand 232L
+  F103 -> stand 237
+  F104 -> stand 249
+  F105 -> stand 232R
+  F106 -> stand 239
+  F107 -> stand R05   (bus)
+  F108 : FAIL
+  F109 : FAIL
+  F110 -> stand 233
+  F111 -> stand 238
+  F112 -> stand R03   (bus)
+  F113 -> stand 240
+  F114 -> stand 250
+  F115 -> stand R06   (bus)
+  F116 -> stand 241
+  F117 -> stand 237
+  F118 -> stand 231
+  F119 -> stand R04   (bus)
+  F120 -> stand 232
+  F121 -> stand 244
+  F122 -> stand 236
+  F123 -> stand 234
+  F124 : FAIL
+  F125 -> stand R01   (bus)
+  F126 -> stand 243
+  F127 -> stand 245
+  F128 : FAIL
+  F129 -> stand 230
+  F130 -> stand 239
+  F131 -> stand 235
+  F132 -> stand 237
+  F133 -> stand 249
+  F134 -> stand 231
+  F135 -> stand 240
+  F136 -> stand 233
+  F137 -> stand 238
+  F138 -> stand 239
+  F139 -> stand 232
+  F140 -> stand 232
+검증: 통과   (재계산 Z1=308,129, Z2=32,875, Z3=10,361,000, 기본식 기준)
+결과 저장: /Users/leeyonghyek/Desktop/경영과학_최종프로젝트/results/c22_r8_n140.html, c22_r8_n140_assignment.csv, c22_r8_n140_result.json
